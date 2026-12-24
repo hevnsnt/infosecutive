@@ -84,3 +84,6 @@ footer ul{display:flex;gap:24px}
 }
 @media(max-width:480px){.top .wrap{padding-top:14px;padding-bottom:6px;gap:0 24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+footer ul{flex-wrap:wrap}/*footer-wrap*/
+.hero .links{font-size:16px}
