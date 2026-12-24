@@ -1,8 +1,9 @@
 /* iPhone security guide. Loads after site.css. */
 .guide [hidden]{display:none!important}
 .guide section,.guide .steps>li,.guide .one{scroll-margin-top:84px}
+.guide #questions{scroll-margin-top:124px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.plain .meta{font-size:17px;color:var(--mist)}
+.plain .meta,.plain .meta a{font-size:17px;color:var(--mist)}
 .guide .plain .wrap{padding-bottom:clamp(36px,5vw,60px)}
 .bar{position:sticky;top:0;z-index:5;background:#fff}
 .bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:0 28px;min-height:60px}

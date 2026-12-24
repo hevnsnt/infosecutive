@@ -1,0 +1,14 @@
+# Bill Swearingen | SixCyber
+
+> Bill Swearingen is a cybersecurity leader and researcher in Kansas City. This site covers his background, research, tools and free security guides.
+
+## Guides
+
+- [How to lock down your iPhone](https://sixcyber.com/projects/iphone-security/): Free iPhone security guide for iOS 27, for the general public. Eight settings to change first, 85 more steps by risk level, common questions, and emergency steps for a stolen or hacked phone. Each step links its source.
+
+## About
+
+- [Background](https://sixcyber.com/about.html): Career history and credentials
+- [Projects](https://sixcyber.com/projects.html): Research, tools and companies
+- [Kansas City cybersecurity](https://sixcyber.com/kansas-city-cybersecurity.html): The local security community
+- [Contact](https://sixcyber.com/contact.html)
