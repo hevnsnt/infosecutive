@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Lock Down an iPhone, iOS 27 | Bill Swearingen | SixCyber</title>
+<meta name="description" content="How to secure an iPhone on iOS 27: the eight settings to change first, then calls, texts, accounts, tracking, and what to do if it is stolen or hacked.">
+<link rel="canonical" href="https://sixcyber.com/projects/iphone-security/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Bill Swearingen">
+<meta property="og:title" content="How to Lock Down an iPhone, iOS 27 | Bill Swearingen | SixCyber">
+<meta property="og:description" content="How to secure an iPhone on iOS 27: the eight settings to change first, then calls, texts, accounts, tracking, and what to do if it is stolen or hacked.">
+<meta property="og:url" content="https://sixcyber.com/projects/iphone-security/">
+<meta property="og:image" content="https://sixcyber.com/assets/img/bill-swearingen-home.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@hevnsnt">
+<meta name="twitter:creator" content="@hevnsnt">
+<meta name="theme-color" content="#28445e">
+<link rel="icon" href="../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/css/site.css?v=4">
+<link rel="stylesheet" href="app.css?v=1">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://sixcyber.com/projects/iphone-security/",
+   "url": "https://sixcyber.com/projects/iphone-security/",
+   "headline": "Lock down your iPhone",
+   "description": "How to secure an iPhone on iOS 27: the eight settings to change first, then calls, texts, accounts, tracking, and what to do if it is stolen or hacked.",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "inLanguage": "en",
+   "about": {
+    "@type": "Thing",
+    "name": "iPhone security"
+   },
+   "author": {
+    "@id": "https://sixcyber.com/#bill"
+   },
+   "publisher": {
+    "@id": "https://sixcyber.com/#org"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://sixcyber.com/#bill",
+   "name": "Bill Swearingen",
+   "url": "https://sixcyber.com/",
+   "jobTitle": "Cybersecurity leader and researcher"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://sixcyber.com/#org",
+   "name": "SixCyber",
+   "legalName": "SixCyber LLC",
+   "url": "https://sixcyber.com/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://sixcyber.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Lock down your iPhone",
+     "item": "https://sixcyber.com/projects/iphone-security/"
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body class="guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="mark" href="../../index.html">Bill Swearingen</a><nav aria-label="Main"><ul><li><a href="../../index.html">Home</a></li><li><a href="../../about.html">Background</a></li><li><a href="../../projects.html" aria-current="true">Projects</a></li><li><a href="../../contact.html">Contact</a></li></ul></nav></div></header>
+<main id="main">
+<div class="plain"><div class="wrap">
+<h1>Lock down your iPhone</h1>
+<p>Eight settings do most of the work. Change those first, then go as far as your risk calls for.</p>
+<p class="meta">For iOS 27. Checked December 24, 2026.</p>
+</div></div>
+<nav class="bar" aria-label="iPhone guide"><div class="wrap">
+<ul><li><a href="#eight">First eight</a></li><li><a href="#all">All steps</a></li><li><a href="#emergency">Emergency</a></li><li><a href="#more">More</a></li></ul>
+<p id="count" aria-live="polite"></p>
+</div><div class="fill" aria-hidden="true"><i id="fill"></i></div></nav>
+
+<div class="view" id="eight">
+<section><div class="wrap">
+<div class="intro"><h2>Do these eight first</h2>
+<p>I have led incident response since 2007. If you only ever change eight things on your phone, change these. The bold line in each step shows where to tap, and the drawing shows how the screen should look when you finish.</p></div>
+<ol class="eight">
+<li class="one" id="update" data-l="1">
+<div><h3>1. Install updates automatically</h3>
+<p class="why">Updates close holes that attackers already know about. The current release, 27.3.1, closes one that may have been used in targeted attacks.</p>
+<ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>Software Update</li><li>Automatic Updates</li></ol>
+<p>Turn on Automatically Install, then go back and install anything waiting.</p>
+<p class="tip">iPhone 11 and later run iOS 27. An iPhone XS or XR stays on iOS 18 and should show 18.7.13. Older models were not in Apple’s December security updates, so plan to replace them.</p>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/update-ios-iph3e504502/ios">Update iOS</a></p>
+<label class="did"><input type="checkbox" id="done-update"> Done<span class="vh">: Install updates automatically</span></label></div>
+<figure class="screen"><figcaption>Automatic Updates</figcaption><div class="me"><span>Automatically Install</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+</li>
+<li class="one" id="passcode" data-l="1">
+<div><h3>2. Use a longer passcode</h3>
+<p class="why">Everything else rests on it. Anyone who has your phone and your passcode can get into most of your life.</p>
+<ol class="path" aria-label="Where to tap"><li>Settings</li><li>Face ID &amp; Passcode</li><li>Change Passcode</li><li>Passcode Options</li></ol>
+<p>Choose Custom Alphanumeric Code, or a custom numeric code longer than six digits. Face ID means you rarely type it.</p>
+<p class="tip">Also turn on Erase Data at the bottom of the same screen. It wipes the phone after 10 wrong codes, so keep a backup, and think twice if children play with it.</p>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/set-a-passcode-iph14a867ae/ios">Set a passcode</a></p>
+<label class="did"><input type="checkbox" id="done-passcode"> Done<span class="vh">: Use a longer passcode</span></label></div>
+<figure class="screen"><figcaption>Passcode Options</figcaption><div class="me"><span>Custom Alphanumeric Code</span><span class="ck" role="img" aria-label="selected">✓</span></div><div><span>Custom Numeric Code</span></div><div><span>4-Digit Numeric Code</span></div></figure>
+</li>
+<li class="one" id="twofactor" data-l="1">
+<div><h3>3. Check two-factor authentication</h3>
+<p class="why">Your Apple Account holds your photos, backups and location. A stolen password alone should not open it.</p>
+<ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li><li>Sign-In &amp; Security</li><li>Two-Factor Authentication</li></ol>
+<p>Make sure it is on and that every trusted phone number is yours. If your phone asks you to approve a sign-in that you did not start, tap Don’t Allow, however often it appears.</p>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/use-two-factor-authentication-iphd709a3c46/ios">Two-factor authentication</a>, <a href="https://support.apple.com/guide/personal-safety/reject-unknown-sign-in-attempts-ipsf8e72746b/web">Unknown sign-in attempts</a></p>
+<label class="did"><input type="checkbox" id="done-twofactor"> Done<span class="vh">: Check two-factor authentication</span></label></div>
+<figure class="screen"><figcaption>Two-Factor Authentication</figcaption><div class="me"><span>Status</span><span class="val">On</span></div><div><span>Trusted number</span><span class="val">Yours</span></div></figure>
+</li>
+<li class="one" id="findmy" data-l="1">
+<div><h3>4. Set up Find My completely</h3>
+<p class="why">It is how you find, lock or erase a missing phone, and it stops a thief from setting up the phone as their own.</p>
+<ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li><li>Find My</li><li>Find My iPhone</li></ol>
+<p>Turn on all three switches. The network option finds the phone offline, and the last lets it report its location before the battery dies.</p>
+<p class="src">Source: <a href="https://support.apple.com/en-us/102648">Turn on Find My</a></p>
+<label class="did"><input type="checkbox" id="done-findmy"> Done<span class="vh">: Set up Find My completely</span></label></div>
+<figure class="screen"><figcaption>Find My iPhone</figcaption><div class="me"><span>Find My iPhone</span><span class="sw on" role="img" aria-label="on"></span></div><div class="me"><span>Find My network</span><span class="sw on" role="img" aria-label="on"></span></div><div class="me"><span>Send Last Location</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+</li>
+<li class="one" id="sdp" data-l="1">
+<div><h3>5. Turn on Stolen Device Protection</h3>
+<p class="why">It covers the case where a thief watched you type your passcode. It comes fifth because it needs the three steps above.</p>
+<ol class="path" aria-label="Where to tap"><li>Settings</li><li>Face ID &amp; Passcode</li><li>Stolen Device Protection</li></ol>
+<p>Turn it on and choose Always. Sensitive actions then need your face or fingerprint, and changes such as a new Apple Account password also wait an hour.</p>
+<p class="tip">It needs two-factor authentication, Find My and Significant Locations. Turn it off before you sell or trade in the phone.</p>
+<p class="src">Source: <a href="https://support.apple.com/en-us/120340">Stolen Device Protection</a></p>
+<label class="did"><input type="checkbox" id="done-sdp"> Done<span class="vh">: Turn on Stolen Device Protection</span></label></div>
+<figure class="screen"><figcaption>Stolen Device Protection</figcaption><div class="me"><span>Stolen Device Protection</span><span class="sw on" role="img" aria-label="on"></span></div><div><span>Away from Familiar Locations</span></div><div class="me"><span>Always</span><span class="ck" role="img" aria-label="selected">✓</span></div></figure>
+</li>
+<li class="one" id="backup" data-l="1">
+<div><h3>6. Keep a backup</h3>
+<p class="why">You will only erase a stolen phone without hesitating if you know your photos are safe.</p>
+<ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li><li>iCloud</li><li>iCloud Backup</li></ol>
+<p>Turn on Back Up This iPhone. With a recent backup you can erase a stolen phone without losing your photos and messages.</p>
+<p class="tip">Apple can read a standard iCloud backup. Advanced Data Protection, in All steps, closes that gap.</p>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/back-up-iphone-iph3ecf67d29/ios">Back up iPhone</a></p>
+<label class="did"><input type="checkbox" id="done-backup"> Done<span class="vh">: Keep a backup</span></label></div>
+<figure class="screen"><figcaption>iCloud Backup</figcaption><div class="me"><span>Back Up This iPhone</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+</li>
+<li class="one" id="calls" data-l="1">
+<div><h3>7. Screen unknown callers</h3>
+<p class="why">Many scams start with a phone call. Make strangers say who they are before your phone rings.</p>
+<ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Phone</li><li>Screen Unknown Callers</li></ol>
+<p>Choose Ask Reason for Calling. Your iPhone answers, asks for a name and reason, then rings and shows you the reply. Choose Silence to send every unsaved number to voicemail.</p>
+<p class="tip">A caller can lie, so screening is not proof of identity. It does not work while roaming, and it switches off for 24 hours after you call emergency services.</p>
+<p class="src">Source: <a href="https://support.apple.com/en-us/111106">Manage unknown callers</a></p>
+<label class="did"><input type="checkbox" id="done-calls"> Done<span class="vh">: Screen unknown callers</span></label></div>
+<figure class="screen"><figcaption>Phone</figcaption><div><span>Never</span></div><div class="me"><span>Ask Reason for Calling</span><span class="ck" role="img" aria-label="selected">✓</span></div><div><span>Silence</span></div></figure>
+</li>
+<li class="one" id="texts" data-l="1">
+<div><h3>8. Screen unknown texts</h3>
+<p class="why">This keeps links from strangers out of sight until you decide to look.</p>
+<ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Messages</li><li>Unknown Senders</li></ol>
+<p>Turn on Screen Unknown Senders, which is off by default. Strangers go to their own folder without alerting you. Their links stay closed and images stay blurred until you mark them as known.</p>
+<p class="tip">Tap Allow Notifications and keep Time Sensitive on if you still receive sign-in codes by text. Choices vary by country.</p>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/screen-and-filter-texts-iph203ab0be4/ios">Screen and filter texts</a></p>
+<label class="did"><input type="checkbox" id="done-texts"> Done<span class="vh">: Screen unknown texts</span></label></div>
+<figure class="screen"><figcaption>Unknown Senders</figcaption><div class="me"><span>Screen Unknown Senders</span><span class="sw on" role="img" aria-label="on"></span></div><div><span>Allow Notifications</span><span class="val">Time Sensitive</span></div></figure>
+</li>
+</ol>
+<p class="next"><a href="#all">Next: all steps</a></p>
+</div></section>
+</div>
+
+<div class="view" id="all">
+<section class="choose"><div class="wrap pair">
+<h2>Then go as far as you need</h2>
+<div class="prose">
+<p class="lead">Security costs convenience, so do not turn on everything. Pick the level that fits your life and open the steps one at a time.</p>
+<fieldset class="levels" hidden><legend>Show me steps for</legend>
+<label><input type="radio" name="lvl" value="1" checked><span>Most people</span></label>
+<label><input type="radio" name="lvl" value="2"><span>Extra careful</span></label>
+<label><input type="radio" name="lvl" value="3"><span>High risk</span></label>
+</fieldset>
+<p id="hint" aria-live="polite"></p>
+<div class="find" hidden><label for="q">Find a step</label><input type="search" id="q" placeholder="Try AirDrop, bank or Wi-Fi" autocomplete="off"></div>
+<div class="links topics"><a href="#theft">If someone takes your phone</a><a href="#strangers">Unknown callers and texts</a><a href="#account">Your accounts and phone number</a><a href="#wireless">Wi-Fi, Bluetooth and sharing</a><a href="#tracking">Apps, ads and the web</a><a href="#compromise">Who already has access</a><a href="#targeted">If you may be a target</a></div>
+</div>
+</div></section>
+
+<p class="wrap" id="none" hidden>No step matches that search. Try a shorter word.</p>
+<section class="topic" id="theft"><div class="wrap pair">
+<div class="side"><h2>If someone takes your phone</h2><p>Limits what a thief, or anyone who picks it up, can see and do.</p></div>
+<ul class="steps">
+<li id="bsi" data-l="1"><input type="checkbox" id="done-bsi" aria-label="Done: Allow security fixes between updates"><details><summary><h3>Allow security fixes between updates</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Background Security Improvements</li></ol>
+<p>Turn on Automatically Install. Apple uses this to patch Safari and system libraries without a full update.</p>
+<figure class="screen"><figcaption>Background Security</figcaption><div class="me"><span>Automatically Install</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/102657">Background Security Improvements</a></p></div></details></li>
+<li id="appupdates" data-l="1"><input type="checkbox" id="done-appupdates" aria-label="Done: Update your apps automatically"><details><summary><h3>Update your apps automatically</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>App Store</li></ol>
+<p>Turn on App Updates. Old versions of apps carry known holes, just like old versions of iOS.</p>
+<figure class="screen"><figcaption>App Store</figcaption><div class="me"><span>App Updates</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/change-settings-and-restrictions-iph3dfd91de/ios">App Store settings</a></p></div></details></li>
+<li id="autolock" data-l="1"><input type="checkbox" id="done-autolock" aria-label="Done: Lock the screen sooner"><details><summary><h3>Lock the screen sooner</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Display &amp; Brightness</li><li>Auto-Lock</li></ol>
+<p>Choose 30 seconds or 1 minute. A shorter wait gives a thief less time with an unlocked phone.</p>
+<figure class="screen"><figcaption>Auto-Lock</figcaption><div class="me"><span>30 Seconds</span><span class="ck" role="img" aria-label="selected">✓</span></div><div><span>1 Minute</span></div><div><span>Never</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/personal-safety/set-a-unique-device-passcode-or-password-ipsd0a253dd5/web">Passcode and Auto-Lock</a></p></div></details></li>
+<li id="previews" data-l="1"><input type="checkbox" id="done-previews" aria-label="Done: Hide message previews on the lock screen"><details><summary><h3>Hide message previews on the lock screen</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Notifications</li><li>Show Previews</li></ol>
+<p>Choose When Unlocked. Otherwise anyone who picks up the phone can read incoming texts and sign-in codes.</p>
+<figure class="screen"><figcaption>Show Previews</figcaption><div><span>Always</span></div><div class="me"><span>When Unlocked</span><span class="ck" role="img" aria-label="selected">✓</span></div><div><span>Never</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/ios">Notification settings</a></p></div></details></li>
+<li id="lockscreen" data-l="1"><input type="checkbox" id="done-lockscreen" aria-label="Done: Close Control Center on the lock screen"><details><summary><h3>Close Control Center on the lock screen</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Face ID &amp; Passcode</li><li>Allow Access When Locked</li></ol>
+<p>Turn off Control Center so a thief cannot switch on Airplane Mode and drop off the map. Turn off anything else you never use while locked.</p>
+<figure class="screen"><figcaption>Allow Access When Locked</figcaption><div class="me"><span>Control Center</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/turn-on-lock-screen-features-iph9a2a69136/ios">Lock Screen features</a></p></div></details></li>
+<li id="sos" data-l="1"><input type="checkbox" id="done-sos" aria-label="Done: Learn the squeeze that forces your passcode"><details><summary><h3>Learn the squeeze that forces your passcode</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Emergency SOS</li></ol>
+<p>Hold the side button and either volume button for about two seconds, until the sliders appear, then let go and tap Cancel. Face ID stays off until the passcode is entered. Use it before a checkpoint, a protest or a confrontation.</p><p class="tip">Practice with both of these switches off. When they are on, holding and releasing the buttons, or pressing the side button five times, starts a countdown to call emergency services.</p>
+<figure class="screen"><figcaption>Emergency SOS</figcaption><div class="me"><span>Call with Hold and Release</span></div><div class="me"><span>Call with 5 Button Presses</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/102381">When Face ID needs a passcode</a></p></div></details></li>
+<li id="sirilock" data-l="2"><input type="checkbox" id="done-sirilock" aria-label="Done: Stop Siri answering while locked"><details><summary><h3>Stop Siri answering while locked</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Siri</li></ol>
+<p>Turn off Allow Siri When Locked, so nobody holding your phone can ask Siri to act for you.</p><p class="tip">On iOS 18 and iOS 26, look under Apple Intelligence &amp; Siri. If you cannot find it, turn off Siri under Allow Access When Locked in Face ID &amp; Passcode.</p>
+<figure class="screen"><figcaption>Siri</figcaption><div class="me"><span>Allow Siri When Locked</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://www.verizon.com/support/knowledge-base-207233">Verizon support</a></p></div></details></li>
+<li id="wired" data-l="2"><input type="checkbox" id="done-wired" aria-label="Done: Block unknown cables and accessories"><details><summary><h3>Block unknown cables and accessories</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Wired Accessories</li></ol>
+<p>Choose Always Ask, or Ask for New Accessories if that is too much. Either stops a tampered charger or a forensic box from opening a data connection unnoticed.</p><p class="tip">These two choices need a USB-C iPhone. On a Lightning model, keep Automatically Allow When Unlocked.</p>
+<figure class="screen"><figcaption>Wired Accessories</figcaption><div class="me"><span>Always Ask</span><span class="ck" role="img" aria-label="selected">✓</span></div><div><span>Ask for New Accessories</span></div><div><span>Automatically Allow When Unlocked</span></div><div><span>Always Allow</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/111806">Wired accessories</a></p></div></details></li>
+<li id="applock" data-l="2"><input type="checkbox" id="done-applock" aria-label="Done: Put Face ID on your sensitive apps"><details><summary><h3>Put Face ID on your sensitive apps</h3><span class="lv">Extra careful</span></summary>
+<div class="body">
+<p>On the Home Screen, touch and hold the app, then tap Require Face ID. Start with email, banking, photos and your authenticator. Locked apps also vanish from search and notification previews.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios">Lock or hide an app</a></p></div></details></li>
+<li id="hiddenphotos" data-l="2"><input type="checkbox" id="done-hiddenphotos" aria-label="Done: Hide private photos"><details><summary><h3>Hide private photos</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Photos</li></ol>
+<p>Hide a photo in the Photos app and it moves to a collection that opens only with Face ID. Then turn off Show Hidden Album, so nobody sees that the collection exists.</p>
+<figure class="screen"><figcaption>Photos</figcaption><div><span>Use Face ID</span><span class="sw on" role="img" aria-label="on"></span></div><div class="me"><span>Show Hidden Album</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios">Hide photos</a></p></div></details></li>
+<li id="guided" data-l="2"><input type="checkbox" id="done-guided" aria-label="Done: Hand over one app, not the whole phone"><details><summary><h3>Hand over one app, not the whole phone</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Accessibility</li><li>Guided Access</li></ol>
+<p>Turn on Guided Access before you lend your phone to a child or a stranger. It keeps them in the app you chose until you enter a passcode.</p><p class="tip">This suits everyday lending. It is not built to stop a skilled attacker.</p>
+<figure class="screen"><figcaption>Guided Access</figcaption><div class="me"><span>Guided Access</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/lock-iphone-to-one-app-iph7fad0d10/ios">Guided Access</a></p></div></details></li>
+</ul>
+</div></section>
+
+<section class="topic" id="strangers" style="padding-top:0"><div class="wrap pair">
+<div class="side"><h2>Unknown callers and texts</h2><p>Save your doctor, school and bank as contacts first, so that they still get through.</p></div>
+<ul class="steps">
+<li id="callfilter" data-l="1"><input type="checkbox" id="done-callfilter" aria-label="Done: Move unknown and spam calls out of your list"><details><summary><h3>Move unknown and spam calls out of your list</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Phone</li><li>Call Filtering</li></ol>
+<p>Turn on both. Spam flagged by your carrier is silenced and sent to voicemail. Missed calls from strangers go to a separate list, which you should check now and then.</p>
+<figure class="screen"><figcaption>Call Filtering</figcaption><div class="me"><span>Unknown Callers</span><span class="sw on" role="img" aria-label="on"></span></div><div class="me"><span>Spam</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/screen-and-block-calls-iphe4b3f7823/ios">Screen and block calls</a></p></div></details></li>
+<li id="facetime" data-l="1"><input type="checkbox" id="done-facetime" aria-label="Done: Silence strangers on FaceTime"><details><summary><h3>Silence strangers on FaceTime</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>FaceTime</li></ol>
+<p>Turn on Silence Unknown Callers. FaceTime has its own switch, so the Phone setting does not cover it.</p>
+<figure class="screen"><figcaption>FaceTime</figcaption><div class="me"><span>Silence Unknown Callers</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/111106">Manage unknown callers</a></p></div></details></li>
+<li id="spam" data-l="1"><input type="checkbox" id="done-spam" aria-label="Done: Filter spam texts, and never reply to them"><details><summary><h3>Filter spam texts, and never reply to them</h3></summary>
+<div class="body">
+<p>In Messages, tap the filter button, then Manage Filtering, and make sure Filter Spam is on. To report a message, swipe left on it and choose Delete and Report Spam.</p><p class="tip">Replying, even with STOP, confirms that your number is live. It also removes the option to report. Block the sender as well, because reporting alone does not.</p>
+<figure class="screen"><figcaption>Manage Filtering</figcaption><div class="me"><span>Filter Spam</span><span class="sw on" role="img" aria-label="on"></span></div><div><span>Screen Unknown Senders</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/report-spam-and-block-senders-iph3f94d910d/ios">Report spam</a></p></div></details></li>
+<li id="impersonation" data-l="1"><input type="checkbox" id="done-impersonation" aria-label="Done: Turn on Impersonation Risk Detection"><details><summary><h3>Turn on Impersonation Risk Detection</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Impersonation Risk Detection</li></ol>
+<p>Turn on Share with App Developers. New in iOS 27: when you make a payment or change a password in a supported app, the app can ask your iPhone whether the moment looks like a scam in progress.</p><p class="tip">The analysis stays on the phone and the app sees only a risk level. If anyone asks you to turn this off, you are probably talking to a scammer.</p>
+<figure class="screen"><figcaption>Impersonation Risk Detection</figcaption><div class="me"><span>Share with App Developers</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/127906">Impersonation Risk Detection</a></p></div></details></li>
+<li id="callback" data-l="1"><input type="checkbox" id="done-callback" aria-label="Done: Hang up and call back"><details><summary><h3>Hang up and call back</h3></summary>
+<div class="body">
+<p>Never give a password, passcode or sign-in code to someone who contacted you. Apple says its support staff never ask for them. Hang up, then call the number on your card or on the company’s own website.</p><p class="tip">Do not trust the number on the screen. Callers can fake it.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/en-us/102568">Avoid scams</a></p></div></details></li>
+<li id="screenshare" data-l="1"><input type="checkbox" id="done-screenshare" aria-label="Done: Never share your screen with a caller"><details><summary><h3>Never share your screen with a caller</h3></summary>
+<div class="body">
+<p>On a FaceTime call, someone viewing your screen can also ask to control it. If you agree, they can open apps, change settings and send messages. Decline unless you know the person and started the call yourself.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/personal-safety/manage-screen-sharing-control-facetime-ips48fe06838/web">Screen sharing and control</a></p></div></details></li>
+<li id="codeword" data-l="1"><input type="checkbox" id="done-codeword" aria-label="Done: Agree on a family code word"><details><summary><h3>Agree on a family code word</h3></summary>
+<div class="body">
+<p>Scammers can clone a voice, so a panicked call from a relative may be fake. Pick a word that only your family knows and ask for it before you send money. No word? Hang up and call them on their usual number.</p>
+
+<p class="src">Source: <a href="https://stopfraudcolorado.gov/common-scams/family-emergency-scams/">Colorado Attorney General</a></p></div></details></li>
+<li id="codes" data-l="2"><input type="checkbox" id="done-codes" aria-label="Done: Delete sign-in codes after use"><details><summary><h3>Delete sign-in codes after use</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>Autofill &amp; Passwords</li></ol>
+<p>Turn on Delete After Use, so used codes do not pile up in Messages and Mail. Better still, move accounts from text codes to passkeys or an authenticator.</p>
+<figure class="screen"><figcaption>Verification Codes</figcaption><div class="me"><span>Delete After Use</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/ipha6173c19f/ios">Verification codes</a></p></div></details></li>
+<li id="sensitive" data-l="2"><input type="checkbox" id="done-sensitive" aria-label="Done: Blur unsolicited nude images"><details><summary><h3>Blur unsolicited nude images</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Sensitive Content Warning</li></ol>
+<p>Turn it on to get a warning before a sensitive image is shown.</p>
+<figure class="screen"><figcaption>Sensitive Content Warning</figcaption><div class="me"><span>Sensitive Content Warning</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/receive-warnings-about-sensitive-content-iphede874992/ios">Sensitive content</a></p></div></details></li>
+<li id="otherdevices" data-l="2"><input type="checkbox" id="done-otherdevices" aria-label="Done: Stop calls ringing on other devices"><details><summary><h3>Stop calls ringing on other devices</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Phone</li><li>Calls on Other Devices</li></ol>
+<p>Turn off Allow Calls on Other Devices, or turn off just the shared iPad or Mac that other people use.</p>
+<figure class="screen"><figcaption>Calls on Other Devices</figcaption><div class="me"><span>Allow Calls on Other Devices</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://www.verizon.com/support/knowledge-base-211138/">Verizon support</a></p></div></details></li>
+<li id="encrypted" data-l="2"><input type="checkbox" id="done-encrypted" aria-label="Done: Use encrypted chats for private topics"><details><summary><h3>Use encrypted chats for private topics</h3><span class="lv">Extra careful</span></summary>
+<div class="body">
+<p>iMessage chats are always encrypted end to end. Chats with Android phones are protected only when you see Encrypted and a lock at the top. If you do not see it, use an app such as Signal or WhatsApp.</p><p class="tip">Ordinary texts and phone calls are not encrypted end to end. FaceTime calls are.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/en-us/104972">iMessage, RCS and SMS</a></p></div></details></li>
+<li id="ckv" data-l="3"><input type="checkbox" id="done-ckv" aria-label="Done: Verify who you are messaging"><details><summary><h3>Verify who you are messaging</h3><span class="lv">High risk</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li><li>Contact Key Verification</li></ol>
+<p>Turn on Verification in iMessage, then compare codes with your most important contacts in person. You are warned if someone tampers with the conversation keys.</p>
+<figure class="screen"><figcaption>Contact Key Verification</figcaption><div class="me"><span>Verification in iMessage</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/118246">Contact Key Verification</a></p></div></details></li>
+<li id="sendastext" data-l="3"><input type="checkbox" id="done-sendastext" aria-label="Done: Stop iMessage falling back to plain text"><details><summary><h3>Stop iMessage falling back to plain text</h3><span class="lv">High risk</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Messages</li></ol>
+<p>Turn off Send as Text Message. Otherwise, a message that cannot go through as iMessage may be sent as an unencrypted text.</p><p class="tip">Messages may fail to send when you have no data connection.</p>
+<figure class="screen"><figcaption>Messages</figcaption><div class="me"><span>Send as Text Message</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf">CISA guidance, 2024</a></p></div></details></li>
+</ul>
+</div></section>
+
+<section class="topic" id="account" style="padding-top:0"><div class="wrap pair">
+<div class="side"><h2>Your accounts and phone number</h2><p>Whoever controls your Apple Account or your number can reset almost everything else.</p></div>
+<ul class="steps">
+<li id="devices" data-l="1"><input type="checkbox" id="done-devices" aria-label="Done: Remove devices you do not recognize"><details><summary><h3>Remove devices you do not recognize</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li></ol>
+<p>Scroll down to the device list. Tap anything old or unfamiliar and remove it from your account. If you find a stranger, change your password straight away.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/keep-your-apple-account-secure-iph904b71f28/ios">Apple Account security</a></p></div></details></li>
+<li id="weak" data-l="1"><input type="checkbox" id="done-weak" aria-label="Done: Fix weak and leaked passwords"><details><summary><h3>Fix weak and leaked passwords</h3></summary>
+<div class="body">
+<p>Open the Passwords app and tap Security. It lists passwords that are easy to guess, reused or found in a known leak. Start with email and banking.</p>
+<figure class="screen"><figcaption>Passwords</figcaption><div><span>Passkeys</span></div><div><span>Codes</span></div><div class="me"><span>Security</span><span class="val">3 to fix</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/change-weak-or-compromised-passwords-iphd5d8daf4f/ios">Weak passwords</a></p></div></details></li>
+<li id="passkeys" data-l="1"><input type="checkbox" id="done-passkeys" aria-label="Done: Move important accounts to passkeys"><details><summary><h3>Move important accounts to passkeys</h3></summary>
+<div class="body">
+<p>Start with email, then banking and social accounts. A passkey cannot be typed into a fake site, so phishing fails. Where passkeys are not offered, use a unique password and a code from the Passwords app instead of a text.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/use-passkeys-to-sign-in-to-websites-and-apps-iphf538ea8d0/ios">Use passkeys</a></p></div></details></li>
+<li id="online" data-l="1"><input type="checkbox" id="done-online" aria-label="Done: Secure your Google, Facebook and other accounts"><details><summary><h3>Secure your Google, Facebook and other accounts</h3></summary>
+<div class="body">
+<p>Your phone is only as safe as the accounts on it. Turn on two-factor authentication for each one, then review where you are signed in. Do your main email account first, because it can reset the others.</p>
+
+<p class="src">Source: <a href="https://myaccount.google.com/security-checkup">Google Security Checkup</a>, <a href="https://www.facebook.com/help/203305893040179">Facebook help</a>, <a href="https://help.instagram.com/149494825257596">Instagram help</a></p></div></details></li>
+<li id="carrier" data-l="1"><input type="checkbox" id="done-carrier" aria-label="Done: Lock your number with your carrier"><details><summary><h3>Lock your number with your carrier</h3></summary>
+<div class="body">
+<p>In your carrier account, turn on both the SIM lock and the port-out lock. They stop criminals from moving your number to their phone. Many carriers treat them as two separate switches, and they may be off by default.</p>
+
+<p class="src">Source: <a href="https://techcrunch.com/2025/07/09/how-to-protect-your-cell-phone-number-from-sim-swap-attacks/">TechCrunch on SIM swaps</a></p></div></details></li>
+<li id="recovery" data-l="1"><input type="checkbox" id="done-recovery" aria-label="Done: Add a recovery contact"><details><summary><h3>Add a recovery contact</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li><li>Sign-In &amp; Security</li><li>Recovery Contacts</li></ol>
+<p>Pick someone you trust. If you are ever locked out, they can give you a code to get back in. They cannot see your account.</p><p class="tip">You can add a Legacy Contact on the same screen, to give someone access to your account after your death.</p>
+<figure class="screen"><figcaption>Sign-In &amp; Security</figcaption><div class="me"><span>Recovery Contacts</span><span class="val">Set up</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/102641">Recovery contacts</a>, <a href="https://support.apple.com/en-us/102631">Legacy Contacts</a></p></div></details></li>
+<li id="adp" data-l="2"><input type="checkbox" id="done-adp" aria-label="Done: Encrypt your iCloud data end to end"><details><summary><h3>Encrypt your iCloud data end to end</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li><li>iCloud</li><li>Advanced Data Protection</li></ol>
+<p>Turn it on to cover backups, photos, notes and more, so that a breach or a legal request to Apple cannot expose them.</p><p class="tip">Apple can no longer recover this data for you. Set up a recovery contact or recovery key first. Not offered in every country.</p>
+<figure class="screen"><figcaption>Advanced Data Protection</figcaption><div class="me"><span>Advanced Data Protection</span><span class="val">On</span></div><div><span>Account Recovery</span><span class="val">Set Up</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/108756">Advanced Data Protection</a></p></div></details></li>
+<li id="simpin" data-l="2"><input type="checkbox" id="done-simpin" aria-label="Done: Set a SIM PIN"><details><summary><h3>Set a SIM PIN</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Cellular</li><li>SIM PIN</li></ol>
+<p>This stops a thief from putting your SIM in another phone to receive your codes.</p><p class="tip">Get the current PIN from your carrier. Never guess, because wrong guesses can lock the SIM for good.</p>
+<figure class="screen"><figcaption>SIM PIN</figcaption><div class="me"><span>SIM PIN</span><span class="sw on" role="img" aria-label="on"></span></div><div><span>Change PIN</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/118228">Use a SIM PIN</a></p></div></details></li>
+<li id="voicemail" data-l="2"><input type="checkbox" id="done-voicemail" aria-label="Done: Change your voicemail password"><details><summary><h3>Change your voicemail password</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Phone</li><li>Change Voicemail Password</li></ol>
+<p>Choose a password that is not your birthday or part of your number. Some services will read a sign-in code to your voicemail.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/change-voicemail-greeting-and-settings-ipha113f4a15/ios">Voicemail settings</a></p></div></details></li>
+<li id="icloudweb" data-l="2"><input type="checkbox" id="done-icloudweb" aria-label="Done: Turn off iCloud access from the web"><details><summary><h3>Turn off iCloud access from the web</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li><li>iCloud</li><li>iCloud.com</li></ol>
+<p>Turn off Allow Data Access. A stolen password then cannot open your photos, mail and notes at iCloud.com. You can still find a lost phone there.</p><p class="tip">Advanced Data Protection turns this off for you.</p>
+<figure class="screen"><figcaption>iCloud.com</figcaption><div class="me"><span>Allow Data Access</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/102630">iCloud on the web</a></p></div></details></li>
+<li id="hidemyemail" data-l="2"><input type="checkbox" id="done-hidemyemail" aria-label="Done: Give out a throwaway email address"><details><summary><h3>Give out a throwaway email address</h3><span class="lv">Extra careful</span></summary>
+<div class="body">
+<p>With iCloud+, tap an email field in Safari and choose Hide My Email. Mail still reaches you, and you can delete the address if it starts to attract spam.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/use-hide-my-email-iphbb888fde2/ios">Hide My Email</a></p></div></details></li>
+<li id="keys" data-l="3"><input type="checkbox" id="done-keys" aria-label="Done: Require a physical security key"><details><summary><h3>Require a physical security key</h3><span class="lv">High risk</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li><li>Sign-In &amp; Security</li><li>Two-Factor Authentication</li><li>Security Keys</li></ol>
+<p>Add at least two keys and store one somewhere safe. New sign-ins to your Apple Account then need a key instead of a six-digit code.</p>
+<figure class="screen"><figcaption>Security Keys</figcaption><div class="me"><span>Add Security Keys</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/use-security-keys-iph5acc5b28c/ios">Security keys</a></p></div></details></li>
+<li id="googleapp" data-l="3"><input type="checkbox" id="done-googleapp" aria-label="Done: Enroll in Google Advanced Protection"><details><summary><h3>Enroll in Google Advanced Protection</h3><span class="lv">High risk</span></summary>
+<div class="body">
+<p>If you use Gmail, this free program adds stronger sign-in checks and limits which apps can reach your data. US cyber officials recommend it for people at high risk.</p>
+
+<p class="src">Source: <a href="https://landing.google.com/advancedprotection/">Advanced Protection</a>, <a href="https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf">CISA guidance, 2024</a></p></div></details></li>
+</ul>
+</div></section>
+
+<section class="topic" id="wireless" style="padding-top:0"><div class="wrap pair">
+<div class="side"><h2>Wi-Fi, Bluetooth and sharing</h2><p>Leave on what you use. Close the rest.</p></div>
+<ul class="steps">
+<li id="airdrop" data-l="1"><input type="checkbox" id="done-airdrop" aria-label="Done: Limit AirDrop to contacts"><details><summary><h3>Limit AirDrop to contacts</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>AirDrop</li></ol>
+<p>Choose Contacts Only, or Receiving Off if you never use it. Since iOS 26.2 anyone outside your contacts must enter a code that you give them.</p>
+<figure class="screen"><figcaption>AirDrop</figcaption><div><span>Receiving Off</span></div><div class="me"><span>Contacts Only</span><span class="ck" role="img" aria-label="selected">✓</span></div><div><span>Everyone for 10 Minutes</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/use-airdrop-to-send-items-to-nearby-devices-iphcd8b9f0af/ios">Use AirDrop</a></p></div></details></li>
+<li id="namedrop" data-l="2"><input type="checkbox" id="done-namedrop" aria-label="Done: Turn off NameDrop"><details><summary><h3>Turn off NameDrop</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>AirDrop</li></ol>
+<p>Turn off Bring Devices Together. NameDrop offers to swap contact details when two iPhones are held close, and it is on by default.</p><p class="tip">You must unlock the phone and approve before anything is shared, so this is a precaution.</p>
+<figure class="screen"><figcaption>AirDrop</figcaption><div class="me"><span>Bring Devices Together</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/namedrop-iphone-share-contact-info-iph1b6c664b7/ios">NameDrop</a></p></div></details></li>
+<li id="wifi" data-l="2"><input type="checkbox" id="done-wifi" aria-label="Done: Tame public Wi-Fi"><details><summary><h3>Tame public Wi-Fi</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Wi-Fi</li><li>Info button beside a network</li></ol>
+<p>Turn off Auto-Join for public networks, or forget them. Keep Private Address and Limit IP Address Tracking on.</p><p class="tip">For anything sensitive, use cellular data instead.</p>
+<figure class="screen"><figcaption>Coffee Shop Wi-Fi</figcaption><div class="me"><span>Auto-Join</span><span class="sw off" role="img" aria-label="off"></span></div><div><span>Private Address</span><span class="sw on" role="img" aria-label="on"></span></div><div><span>Limit IP Address Tracking</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/use-a-private-network-address-iph6b324bb33/ios">Private addresses</a></p></div></details></li>
+<li id="router" data-l="2"><input type="checkbox" id="done-router" aria-label="Done: Secure your home Wi-Fi"><details><summary><h3>Secure your home Wi-Fi</h3><span class="lv">Extra careful</span></summary>
+<div class="body">
+<p>In your router’s app, set security to WPA3 Personal, or WPA2/WPA3 Transitional if you own older devices. Turn on automatic firmware updates and replace the default password.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/en-us/102766">Router settings</a></p></div></details></li>
+<li id="vpn" data-l="2"><input type="checkbox" id="done-vpn" aria-label="Done: Be choosy about VPNs"><details><summary><h3>Be choosy about VPNs</h3><span class="lv">Extra careful</span></summary>
+<div class="body">
+<p>A VPN hides your traffic from the network but shows it to the VPN company. Delete free ones you do not trust. US cyber officials advise people at high risk against personal VPNs.</p><p class="tip">A VPN that your employer requires is a different case. Keep it.</p>
+
+<p class="src">Source: <a href="https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf">CISA guidance, 2024</a></p></div></details></li>
+<li id="trustpc" data-l="2"><input type="checkbox" id="done-trustpc" aria-label="Done: Trust only your own computer"><details><summary><h3>Trust only your own computer</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>Transfer or Reset iPhone</li><li>Reset</li><li>Reset Location &amp; Privacy</li></ol>
+<p>When a computer asks for trust, tap Don’t Trust unless it is yours. A trusted computer can copy your photos, contacts and more. To forget every computer you have trusted, reset Location &amp; Privacy.</p><p class="tip">This reset also clears app permissions, so apps will ask again.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/en-us/109054">Trust This Computer</a></p></div></details></li>
+<li id="btapps" data-l="2"><input type="checkbox" id="done-btapps" aria-label="Done: Remove Bluetooth access from apps"><details><summary><h3>Remove Bluetooth access from apps</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Bluetooth</li></ol>
+<p>Turn it off for any app that does not control an accessory. Shops and ad networks use Bluetooth to work out where you are.</p><p class="tip">Not using Bluetooth at all? Turn it off in Settings. The Control Center button only disconnects accessories until the next day.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios">Hardware access</a></p></div></details></li>
+<li id="hotspot" data-l="2"><input type="checkbox" id="done-hotspot" aria-label="Done: Turn off Personal Hotspot when idle"><details><summary><h3>Turn off Personal Hotspot when idle</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Cellular</li><li>Personal Hotspot</li></ol>
+<p>Turn off Allow Others to Join, and use a long Wi-Fi password for the times you need it.</p>
+<figure class="screen"><figcaption>Personal Hotspot</figcaption><div class="me"><span>Allow Others to Join</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/share-your-internet-connection-iph45447ca6/ios">Personal Hotspot</a></p></div></details></li>
+<li id="devicename" data-l="2"><input type="checkbox" id="done-devicename" aria-label="Done: Take your name off your iPhone"><details><summary><h3>Take your name off your iPhone</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>About</li><li>Name</li></ol>
+<p>Change the name to something plain, such as “iPhone”. The name appears over AirDrop, Bluetooth and Personal Hotspot.</p>
+<figure class="screen"><figcaption>About</figcaption><div class="me"><span>Name</span><span class="val">iPhone</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/change-the-name-of-your-iphone-iphf256af64f/ios">Change the name</a></p></div></details></li>
+<li id="handoff" data-l="3"><input type="checkbox" id="done-handoff" aria-label="Done: Turn off Handoff"><details><summary><h3>Turn off Handoff</h3><span class="lv">High risk</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>AirPlay &amp; Continuity</li></ol>
+<p>Turn it off if you do not move work between Apple devices. It keeps what you are doing from showing up on a nearby Mac or iPad.</p>
+<figure class="screen"><figcaption>AirPlay &amp; Continuity</figcaption><div class="me"><span>Handoff</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/iphcec5d0a9d/ios">Handoff</a></p></div></details></li>
+<li id="airplay" data-l="3"><input type="checkbox" id="done-airplay" aria-label="Done: Stop automatic AirPlay"><details><summary><h3>Stop automatic AirPlay</h3><span class="lv">High risk</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>AirPlay &amp; Continuity</li><li>Automatically AirPlay</li></ol>
+<p>Choose Ask or Never, so your screen or audio does not jump to a nearby TV.</p>
+<figure class="screen"><figcaption>Automatically AirPlay</figcaption><div class="me"><span>Never</span><span class="ck" role="img" aria-label="selected">✓</span></div><div><span>Ask</span></div><div><span>Automatic</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/stream-video-and-audio-from-your-iphone-iphd668e80e6/ios">AirPlay</a></p></div></details></li>
+<li id="wifisync" data-l="3"><input type="checkbox" id="done-wifisync" aria-label="Done: Stop Wi-Fi sync and encrypt computer backups"><details><summary><h3>Stop Wi-Fi sync and encrypt computer backups</h3><span class="lv">High risk</span></summary>
+<div class="body">
+<p>Connect the phone to your Mac and select it in Finder. Under General, turn off the option to show this iPhone when on Wi-Fi, and turn on Encrypt local backup. An unencrypted backup on a laptop is an easy copy of your phone.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/back-up-iphone-iph3ecf67d29/ios">Back up iPhone</a></p></div></details></li>
+</ul>
+</div></section>
+
+<section class="topic" id="tracking" style="padding-top:0"><div class="wrap pair">
+<div class="side"><h2>Apps, ads and the web</h2><p>Leaked location and browsing data gets sold, and it makes scams more convincing.</p></div>
+<ul class="steps">
+<li id="track" data-l="1"><input type="checkbox" id="done-track" aria-label="Done: Stop apps asking to track you"><details><summary><h3>Stop apps asking to track you</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Tracking</li></ol>
+<p>Turn off Allow Apps to Request to Track, then turn off any app already on the list.</p>
+<figure class="screen"><figcaption>Tracking</figcaption><div class="me"><span>Allow Apps to Request to Track</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/control-app-tracking-permissions-iph4f4cbd242/ios">App tracking</a></p></div></details></li>
+<li id="location" data-l="1"><input type="checkbox" id="done-location" aria-label="Done: Cut back location access"><details><summary><h3>Cut back location access</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Location Services</li></ol>
+<p>Set most apps to Never or While Using. Turn off Precise Location for weather, news and shopping apps.</p>
+<figure class="screen"><figcaption>Weather app</figcaption><div><span>Never</span></div><div class="me"><span>While Using the App</span><span class="ck" role="img" aria-label="selected">✓</span></div><div><span>Always</span></div><div class="me"><span>Precise Location</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/control-the-location-information-you-share-iph3dd5f9be/ios">Location sharing</a></p></div></details></li>
+<li id="permissions" data-l="1"><input type="checkbox" id="done-permissions" aria-label="Done: Trim what apps can reach"><details><summary><h3>Trim what apps can reach</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li></ol>
+<p>Open Contacts, Photos, Microphone, Camera and Local Network in turn. Remove any app that has no clear need. For Contacts and Photos, choose Limited Access and share only the items the app needs.</p>
+<figure class="screen"><figcaption>Contacts</figcaption><div><span>Full Access</span></div><div class="me"><span>Limited Access</span><span class="ck" role="img" aria-label="selected">✓</span></div><div><span>None</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/control-access-to-contacts-iph9536aa9a5/ios">Contacts access</a>, <a href="https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios">Hardware access</a>, <a href="https://support.apple.com/en-us/102229">Local network</a></p></div></details></li>
+<li id="keyboards" data-l="1"><input type="checkbox" id="done-keyboards" aria-label="Done: Check your add-on keyboards"><details><summary><h3>Check your add-on keyboards</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>Keyboard</li><li>Keyboards</li></ol>
+<p>Delete any keyboard you do not use. For the rest, tap the name and turn off Allow Full Access. With it on, the maker can collect what you type.</p><p class="tip">Apple’s own keyboards are fine. This is about ones you installed from the App Store.</p>
+<figure class="screen"><figcaption>Add-on keyboard</figcaption><div class="me"><span>Allow Full Access</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://developer.apple.com/documentation/uikit/configuring-open-access-for-a-custom-keyboard">Keyboard access</a>, <a href="https://support.apple.com/guide/iphone/add-or-change-keyboards-iph73b71eb/ios">Remove a keyboard</a></p></div></details></li>
+<li id="safari" data-l="1"><input type="checkbox" id="done-safari" aria-label="Done: Stop sites from recognizing your phone"><details><summary><h3>Stop sites from recognizing your phone</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Safari</li><li>Advanced</li><li>Advanced Tracking and Fingerprinting Protection</li></ol>
+<p>Choose All Browsing. Sites can identify your phone by its unique mix of settings, even without cookies, and this makes that harder. If one site breaks, relax the setting for a moment instead of leaving it off.</p>
+<figure class="screen"><figcaption>Tracking Protection</figcaption><div><span>Off</span></div><div><span>Private Browsing</span></div><div class="me"><span>All Browsing</span><span class="ck" role="img" aria-label="selected">✓</span></div></figure>
+<p class="src">Source: <a href="https://www.macrumors.com/guide/ios-26-safari-features/">MacRumors on Safari</a></p></div></details></li>
+<li id="safaribasics" data-l="1"><input type="checkbox" id="done-safaribasics" aria-label="Done: Keep Safari’s warnings on"><details><summary><h3>Keep Safari’s warnings on</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Safari</li></ol>
+<p>Check that Fraudulent Website Warning and Prevent Cross-Site Tracking are on. The first warns you before a suspected phishing page opens.</p>
+<figure class="screen"><figcaption>Safari</figcaption><div><span>Prevent Cross-Site Tracking</span><span class="sw on" role="img" aria-label="on"></span></div><div class="me"><span>Fraudulent Website Warning</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/customize-your-safari-settings-iphb3100d149/ios">Safari settings</a></p></div></details></li>
+<li id="http" data-l="1"><input type="checkbox" id="done-http" aria-label="Done: Get a warning on insecure sites"><details><summary><h3>Get a warning on insecure sites</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Safari</li></ol>
+<p>Turn on Not Secure Connection Warning. Safari then warns you before opening a page that others on the network could read or alter.</p>
+<figure class="screen"><figcaption>Safari</figcaption><div class="me"><span>Not Secure Connection Warning</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/get-http-website-warnings-iphfba2ed790/ios">HTTP warnings</a></p></div></details></li>
+<li id="mail" data-l="1"><input type="checkbox" id="done-mail" aria-label="Done: Hide your activity from email senders"><details><summary><h3>Hide your activity from email senders</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Mail</li><li>Privacy Protection</li></ol>
+<p>Turn on Protect Mail Activity. Senders can no longer see when you opened a message or where you were.</p><p class="tip">For a stricter setup, turn it off and use Block All Remote Content with Hide IP Address. Many emails will look broken.</p>
+<figure class="screen"><figcaption>Privacy Protection</figcaption><div class="me"><span>Protect Mail Activity</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios">Mail privacy</a></p></div></details></li>
+<li id="ads" data-l="2"><input type="checkbox" id="done-ads" aria-label="Done: Turn off Apple personalized ads"><details><summary><h3>Turn off Apple personalized ads</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Apple Advertising</li></ol>
+<p>Turn off Personalized Ads. You will see just as many ads, but they will not be based on your activity.</p>
+<figure class="screen"><figcaption>Apple Advertising</figcaption><div class="me"><span>Personalized Ads</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/iphf60a6a256/ios">Apple advertising</a></p></div></details></li>
+<li id="analytics" data-l="2"><input type="checkbox" id="done-analytics" aria-label="Done: Stop sending usage data"><details><summary><h3>Stop sending usage data</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Analytics &amp; Improvements</li></ol>
+<p>Turn off Share iPhone Analytics and any other switches you see. Apple and app makers then receive fewer reports about how you use the phone.</p>
+<figure class="screen"><figcaption>Analytics &amp; Improvements</figcaption><div class="me"><span>Share iPhone Analytics</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://www.apple.com/legal/privacy/data/en/device-analytics/">Device analytics</a></p></div></details></li>
+<li id="sysloc" data-l="2"><input type="checkbox" id="done-sysloc" aria-label="Done: Cut back system location use"><details><summary><h3>Cut back system location use</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Location Services</li><li>System Services</li></ol>
+<p>Scroll to the bottom of Location Services and open System Services. Turn off iPhone Analytics, Routing &amp; Traffic and Improve Maps.</p><p class="tip">Leave Significant Locations and Find My iPhone on. Stolen Device Protection and tracker alerts need them.</p>
+<figure class="screen"><figcaption>System Services</figcaption><div><span>Significant Locations</span><span class="sw on" role="img" aria-label="on"></span></div><div class="me"><span>iPhone Analytics</span><span class="sw off" role="img" aria-label="off"></span></div><div class="me"><span>Routing &amp; Traffic</span><span class="sw off" role="img" aria-label="off"></span></div><div class="me"><span>Improve Maps</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://www.privacyguides.org/en/os/ios-overview/">Privacy Guides</a></p></div></details></li>
+<li id="ai" data-l="2"><input type="checkbox" id="done-ai" aria-label="Done: Decide what AI features can see"><details><summary><h3>Decide what AI features can see</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Siri</li><li>ChatGPT</li></ol>
+<p>If you use ChatGPT with Siri, keep Confirm Requests on so nothing is sent without your approval. In the Siri app, delete old chats, which are kept until you remove them.</p><p class="tip">Only newer iPhones with Apple Intelligence show these options. The Siri app needs the Siri AI beta in iOS 27.</p>
+<figure class="screen"><figcaption>ChatGPT</figcaption><div class="me"><span>Confirm Requests</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/turn-on-chatgpt-iph00fd3c8c2/ios">ChatGPT and Siri</a>, <a href="https://support.apple.com/guide/personal-safety/limit-or-delete-siri-app-conversations-ips245486242/web">Siri conversations</a></p></div></details></li>
+<li id="privatetabs" data-l="2"><input type="checkbox" id="done-privatetabs" aria-label="Done: Lock your private tabs"><details><summary><h3>Lock your private tabs</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Safari</li></ol>
+<p>Turn on Require Face ID to Unlock Private Browsing. Private tabs then lock when you stop using them.</p>
+<figure class="screen"><figcaption>Safari</figcaption><div class="me"><span>Require Face ID to Unlock Private Browsing</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/browse-the-web-privately-iphb01fc3c85/ios">Private Browsing</a></p></div></details></li>
+<li id="gpc" data-l="2"><input type="checkbox" id="done-gpc" aria-label="Done: Tell websites not to sell your data"><details><summary><h3>Tell websites not to sell your data</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Safari</li><li>Advanced</li></ol>
+<p>Turn on Use Global Privacy Control, added in iOS 27.3. It is a request rather than a block, though some state laws require sites to honor it.</p>
+<figure class="screen"><figcaption>Advanced</figcaption><div class="me"><span>Use Global Privacy Control</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/">MacRumors on 27.3</a></p></div></details></li>
+<li id="relay" data-l="2"><input type="checkbox" id="done-relay" aria-label="Done: Encrypt your browsing traffic"><details><summary><h3>Encrypt your browsing traffic</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>[your name]</li><li>iCloud</li><li>Private Relay</li></ol>
+<p>With a paid iCloud+ plan, turn on Private Relay. It hides your IP address from sites and your Safari browsing from the network.</p><p class="tip">It does not cover most other apps. Without iCloud+, an encrypted DNS app from Cloudflare or Quad9 hides the names of the sites you look up.</p>
+<figure class="screen"><figcaption>Private Relay</figcaption><div class="me"><span>Private Relay</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/protect-web-browsing-icloud-private-relay-iph499d287c2/ios">Private Relay</a></p></div></details></li>
+<li id="metadata" data-l="2"><input type="checkbox" id="done-metadata" aria-label="Done: Remove location from photos you share"><details><summary><h3>Remove location from photos you share</h3><span class="lv">Extra careful</span></summary>
+<div class="body">
+<p>In Photos, select the picture, tap Share, tap Options at the top, and turn off Location. Otherwise a photo taken at home can carry your home address.</p>
+<figure class="screen"><figcaption>Options</figcaption><div class="me"><span>Location</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/personal-safety/ips0d7a5df82/web">Photo locations</a></p></div></details></li>
+<li id="admeasure" data-l="3"><input type="checkbox" id="done-admeasure" aria-label="Done: Turn off ad measurement in Safari"><details><summary><h3>Turn off ad measurement in Safari</h3><span class="lv">High risk</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Safari</li><li>Advanced</li></ol>
+<p>Turn off Privacy Preserving Ad Measurement. It sends advertisers limited reports on whether an ad was seen or tapped.</p>
+<figure class="screen"><figcaption>Advanced</figcaption><div class="me"><span>Privacy Preserving Ad Measurement</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://ssd.eff.org/module/how-to-get-to-know-iphone-privacy-and-security-settings">EFF iPhone guide</a></p></div></details></li>
+</ul>
+</div></section>
+
+<section class="topic" id="compromise" style="padding-top:0"><div class="wrap pair">
+<div class="side"><h2>Who already has access</h2><p>Check now, and again after a breakup, a job change or a lost phone. If someone may be monitoring you, removing their access can alert them, so plan for your safety first. In the US, the National Domestic Violence Hotline can help: 800-799-7233.</p></div>
+<ul class="steps">
+<li id="safetycheck" data-l="1"><input type="checkbox" id="done-safetycheck" aria-label="Done: Run Safety Check"><details><summary><h3>Run Safety Check</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Safety Check</li><li>Manage Sharing &amp; Access</li></ol>
+<p>Walk through the people, apps and devices that can see your information, and cut off what you do not want.</p><p class="tip">In immediate danger, choose Emergency Reset on the same screen to stop all sharing at once. It does not cover Google, Meta or other accounts.</p>
+<figure class="screen"><figcaption>Safety Check</figcaption><div><span>Emergency Reset</span></div><div class="me"><span>Manage Sharing &amp; Access</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/personal-safety/ips2aad835e1/web">Safety Check</a></p></div></details></li>
+<li id="people" data-l="1"><input type="checkbox" id="done-people" aria-label="Done: Check who can see your location"><details><summary><h3>Check who can see your location</h3></summary>
+<div class="body">
+<p>Open Find My, tap People, and review the list. Then open Google Maps, tap your picture, and tap Location sharing. The two are separate.</p><p class="tip">iOS 27 can also hide your location from one person for a while without notifying them.</p>
+
+<p class="src">Source: <a href="https://www.macrumors.com/2026/09/14/ios-27-find-my-app-hide-location/">MacRumors on Find My</a></p></div></details></li>
+<li id="forwarding" data-l="1"><input type="checkbox" id="done-forwarding" aria-label="Done: Check nobody receives your calls, texts or mail"><details><summary><h3>Check nobody receives your calls, texts or mail</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Phone</li><li>Call Forwarding</li></ol>
+<p>Call Forwarding should be off unless you set it up. Then open Text Message Forwarding in the Messages settings and turn off devices you do not use. If you have iCloud Mail, look for forwarding rules at icloud.com/mail.</p>
+<figure class="screen"><figcaption>Call Forwarding</figcaption><div class="me"><span>Call Forwarding</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/personal-safety/review-forwarding-settings-ips07e9f4def/web">Forwarding settings</a></p></div></details></li>
+<li id="linked" data-l="1"><input type="checkbox" id="done-linked" aria-label="Done: Check devices linked to your chat apps"><details><summary><h3>Check devices linked to your chat apps</h3></summary>
+<div class="body">
+<p>In WhatsApp, Signal and Telegram, open the settings and look for Linked Devices or Devices. Remove any you do not recognize. Attackers trick people into linking a device or sharing a code, then read every message.</p><p class="tip">Real support teams never message you inside the app to ask for a code, a PIN or a backup recovery key.</p>
+
+<p class="src">Source: <a href="https://www.ic3.gov/PSA/2026/PSA260320">FBI and CISA warning</a>, <a href="https://www.ic3.gov/PSA/2026/PSA260626">June 2026 update</a></p></div></details></li>
+<li id="trackers" data-l="1"><input type="checkbox" id="done-trackers" aria-label="Done: Turn on alerts for hidden trackers"><details><summary><h3>Turn on alerts for hidden trackers</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Notifications</li><li>Tracking Notifications</li></ol>
+<p>Turn on Allow Notifications. Your iPhone then warns you if someone else’s AirTag or similar tracker is moving with you.</p><p class="tip">Alerts also need Bluetooth, Location Services and Significant Locations.</p>
+<figure class="screen"><figcaption>Tracking Notifications</figcaption><div class="me"><span>Allow Notifications</span><span class="sw on" role="img" aria-label="on"></span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/119874">Unwanted trackers</a></p></div></details></li>
+<li id="face" data-l="1"><input type="checkbox" id="done-face" aria-label="Done: Look for a second face"><details><summary><h3>Look for a second face</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Face ID &amp; Passcode</li></ol>
+<p>If you see Set Up an Alternate Appearance, only one face is enrolled. If that option is missing and you never added one, tap Reset Face ID, enroll again and change your passcode.</p>
+<figure class="screen"><figcaption>Face ID</figcaption><div class="me"><span>Set Up an Alternate Appearance</span></div><div><span>Reset Face ID</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/set-up-face-id-iph6d162927a/ios">Set up Face ID</a></p></div></details></li>
+<li id="profiles" data-l="1"><input type="checkbox" id="done-profiles" aria-label="Done: Look for unknown profiles"><details><summary><h3>Look for unknown profiles</h3></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>VPN &amp; Device Management</li></ol>
+<p>A profile can route your traffic or control your settings. Remove any you do not recognize. On a work or school phone, ask IT first.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/install-or-remove-configuration-profiles-iph6c493b19/ios">Configuration profiles</a></p></div></details></li>
+<li id="apps" data-l="1"><input type="checkbox" id="done-apps" aria-label="Done: Install apps only from the App Store"><details><summary><h3>Install apps only from the App Store</h3></summary>
+<div class="body">
+<p>Refuse any request to install an app through TestFlight, a web link or a profile, especially for investing, dating or tech support. Scammers use test apps because they skip the normal store review. Delete apps you no longer use.</p>
+
+<p class="src">Source: <a href="https://www.ic3.gov/PSA/2023/PSA230814">FBI warning on test apps</a></p></div></details></li>
+<li id="dots" data-l="1"><input type="checkbox" id="done-dots" aria-label="Done: Know the recording dots"><details><summary><h3>Know the recording dots</h3></summary>
+<div class="body">
+<p>Green at the top of the screen means the camera is on. Orange means only the microphone is. If a dot appears when you did not expect it, open Control Center to see which app is responsible.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios">Camera and microphone access</a></p></div></details></li>
+<li id="report" data-l="2"><input type="checkbox" id="done-report" aria-label="Done: Read the App Privacy Report"><details><summary><h3>Read the App Privacy Report</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>App Privacy Report</li></ol>
+<p>Turn it on, wait a week, then look for apps that use your location, microphone or contacts without a good reason.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/iphone/control-access-to-information-in-apps-iph251e92810/ios">App Privacy Report</a></p></div></details></li>
+<li id="mirroring" data-l="2"><input type="checkbox" id="done-mirroring" aria-label="Done: Check which Macs can control your iPhone"><details><summary><h3>Check which Macs can control your iPhone</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>General</li><li>AirPlay &amp; Continuity</li><li>iPhone Mirroring</li></ol>
+<p>iPhone Mirroring lets a Mac on your Apple Account see and use your locked phone. Review the list and its recent sessions, then remove any Mac that is not yours.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/guide/personal-safety/manage-iphone-mirroring-on-your-iphone-or-mac-ips70daa1bcf/web">iPhone Mirroring</a></p></div></details></li>
+<li id="restart" data-l="2"><input type="checkbox" id="done-restart" aria-label="Done: Restart once a week"><details><summary><h3>Restart once a week</h3><span class="lv">Extra careful</span></summary>
+<div class="body">
+<p>Some spyware lives only in memory, so a restart removes it. It also puts the phone in its most locked state until you enter the passcode. An iPhone left locked for about three days restarts itself.</p>
+
+<p class="src">Source: <a href="https://techcrunch.com/2024/11/14/new-apple-security-feature-reboots-iphones-after-3-days-researchers-confirm/">TechCrunch on automatic restarts</a></p></div></details></li>
+<li id="dev" data-l="2"><input type="checkbox" id="done-dev" aria-label="Done: Confirm Developer Mode is off"><details><summary><h3>Confirm Developer Mode is off</h3><span class="lv">Extra careful</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Developer Mode</li></ol>
+<p>Most people will not see this option at all, which is fine. If it is on and you do not build apps, turn it off and finish the other checks here.</p>
+<figure class="screen"><figcaption>Developer Mode</figcaption><div class="me"><span>Developer Mode</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device">Developer Mode</a></p></div></details></li>
+</ul>
+</div></section>
+
+<section class="topic" id="targeted" style="padding-top:0"><div class="wrap pair">
+<div class="side"><h2>If you may be a target</h2><p>For journalists, activists, executives, officials and anyone who has had an Apple threat notification.</p></div>
+<ul class="steps">
+<li id="lockdown" data-l="3"><input type="checkbox" id="done-lockdown" aria-label="Done: Turn on Lockdown Mode"><details><summary><h3>Turn on Lockdown Mode</h3><span class="lv">High risk</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Privacy &amp; Security</li><li>Lockdown Mode</li></ol>
+<p>It shuts the routes that mercenary spyware uses: most message attachments, link previews, complex web code, 2G and 3G, unsecured Wi-Fi and FaceTime calls from strangers. Turn it on for your iPad and Mac too.</p><p class="tip">Expect some sites and features to break. You can exempt a trusted site or app, and iOS 27 adds exemptions for individual contacts. Each one weakens the protection.</p>
+<figure class="screen"><figcaption>Lockdown Mode</figcaption><div class="me"><span>Turn On Lockdown Mode</span></div></figure>
+<p class="src">Source: <a href="https://support.apple.com/en-us/105120">Lockdown Mode</a></p></div></details></li>
+<li id="threat" data-l="3"><input type="checkbox" id="done-threat" aria-label="Done: Know what a real Apple warning looks like"><details><summary><h3>Know what a real Apple warning looks like</h3><span class="lv">High risk</span></summary>
+<div class="body">
+<p>Apple alerts people it believes were targeted by mercenary spyware. A real alert never asks you to tap a link, install anything or share a code. To check one, sign in at account.apple.com yourself and look for a banner at the top.</p>
+
+<p class="src">Source: <a href="https://support.apple.com/en-us/102174">Threat notifications</a></p></div></details></li>
+<li id="border" data-l="3"><input type="checkbox" id="done-border" aria-label="Done: Power off before a border or checkpoint"><details><summary><h3>Power off before a border or checkpoint</h3><span class="lv">High risk</span></summary>
+<div class="body">
+<p>Turn the phone off completely, not just to sleep. Until you enter the passcode again, its data is much harder to extract. Turn off Face ID too, and carry less data if you can.</p><p class="tip">Your rights depend on the country and your immigration status. Get legal advice before you travel if this matters to you.</p>
+
+<p class="src">Source: <a href="https://www.eff.org/deeplinks/2025/06/journalist-security-checklist-preparing-devices-travel-through-us-border">EFF border checklist</a></p></div></details></li>
+<li id="hardware" data-l="3"><input type="checkbox" id="done-hardware" aria-label="Done: Use a recent iPhone"><details><summary><h3>Use a recent iPhone</h3><span class="lv">High risk</span></summary>
+<div class="body">
+<p>iPhone 17 and later include Memory Integrity Enforcement, which blocks many of the memory tricks that spyware relies on. No setting can add it to an older phone.</p>
+
+<p class="src">Source: <a href="https://security.apple.com/blog/memory-integrity-enforcement/">Apple Security Research</a></p></div></details></li>
+<li id="js" data-l="3"><input type="checkbox" id="done-js" aria-label="Done: Turn off JavaScript, if you will not use Lockdown Mode"><details><summary><h3>Turn off JavaScript, if you will not use Lockdown Mode</h3><span class="lv">High risk</span></summary>
+<div class="body"><ol class="path" aria-label="Where to tap"><li>Settings</li><li>Apps</li><li>Safari</li><li>Advanced</li></ol>
+<p>Most web exploits need JavaScript, but so do most websites. Lockdown Mode is the better trade for nearly everyone.</p><p class="tip">This covers Safari only, not web pages opened inside other apps.</p>
+<figure class="screen"><figcaption>Advanced</figcaption><div class="me"><span>JavaScript</span><span class="sw off" role="img" aria-label="off"></span></div></figure>
+<p class="src">Source: <a href="https://www.verizon.com/support/knowledge-base-207025/">Verizon support</a></p></div></details></li>
+<li id="help" data-l="3"><input type="checkbox" id="done-help" aria-label="Done: Get expert help if you suspect spyware"><details><summary><h3>Get expert help if you suspect spyware</h3><span class="lv">High risk</span></summary>
+<div class="body">
+<p>Do not erase the phone, because that destroys the evidence. Use a different device to contact your security team. Journalists and activists can reach the free Access Now Digital Security Helpline.</p>
+
+<p class="src">Source: <a href="https://www.accessnow.org/help/">Access Now helpline</a></p></div></details></li>
+</ul>
+</div></section>
+</div>
+
+<div class="view" id="emergency">
+<section class="dark"><div class="wrap">
+<div class="intro"><h2>If it has already happened</h2>
+<p>Work from top to bottom. Use a different device where you can.</p></div>
+<div class="now">
+<div><h3>Your iPhone was stolen</h3><ol><li>Go to <a href="https://www.icloud.com/find">iCloud.com/find</a> and choose Mark as Lost. You do not need a sign-in code.</li><li>Ask your carrier to suspend the line.</li><li>Change your Apple Account password, then call your bank.</li><li>Report it to the police. Do not go after it yourself.</li><li>Never remove it from Find My, even if a message tells you it was found. That unlocks it for the thief.</li></ol><p class="src"><a href="https://support.apple.com/en-us/120837">Apple: stolen iPhone</a></p></div>
+<div><h3>You gave a scammer money or details</h3><ol><li>Call your bank or card company and ask them to stop the payment.</li><li>Change any password you shared, starting with email.</li><li>Delete any app or profile they had you install.</li><li>In the US, report it at <a href="https://reportfraud.ftc.gov/">ReportFraud.ftc.gov</a>. If they have your Social Security number, start at <a href="https://www.identitytheft.gov/">IdentityTheft.gov</a>.</li></ol></div>
+<div><h3>Someone is in your Apple Account</h3><ol><li>Change the password. If you cannot, go to iforgot.apple.com.</li><li>At account.apple.com, remove devices and phone numbers that are not yours.</li><li>Ask your carrier whether your calls or texts are being forwarded.</li></ol><p class="src"><a href="https://support.apple.com/en-us/102560">Apple: compromised account</a></p></div>
+<div><h3>You found a tracker</h3><ol><li>Save a screenshot of the alert and photograph the tracker.</li><li>If you feel unsafe, go to a public place and contact the police.</li><li>Think before you disable it. The owner may notice.</li></ol><p class="src"><a href="https://support.apple.com/en-us/119874">Apple: unwanted trackers</a></p></div>
+<div><h3>You think someone is watching your phone</h3><ol><li>Use a device they have never touched to look for help.</li><li>Make a safety plan before you cut off their access.</li><li>If you suspect spyware, keep the phone as it is and <a href="#help">get expert help</a>.</li></ol></div>
+<div><h3>You are selling or giving it away</h3><ol><li>Back it up and move to your new phone.</li><li>Turn off Stolen Device Protection and sign out of iCloud.</li><li>Go to General, Transfer or Reset iPhone, and erase everything.</li></ol><p class="src"><a href="https://support.apple.com/en-us/109511">Apple: before you sell</a></p></div>
+</div>
+<p class="who">Companies can reach an incident commander through <a href="https://trifident.com">Trifident</a>. Families and family offices can go to <a href="https://fieldcraftcyber.com">FieldCraft Cyber</a>.</p>
+</div></section>
+</div>
+
+<div class="view" id="more">
+<section><div class="wrap pair">
+<h2>Advice that is out of date</h2>
+<ul class="list">
+<li><h3>Leave Significant Locations on</h3><p>Older guides say to turn it off. Stolen Device Protection now depends on it. The data is end-to-end encrypted, and you can still clear the history.</p></li>
+<li><h3>USB Accessories is now Wired Accessories</h3><p>It left the Face ID &amp; Passcode screen. Look in Privacy &amp; Security, under Security.</p></li>
+<li><h3>Phone, Messages, Safari and Mail moved</h3><p>Their settings now sit one level down, in Settings, then Apps.</p></li>
+<li><h3>Five quick presses can dial for help</h3><p>If Call with 5 Button Presses is on, that shortcut starts an emergency call. To force the passcode quietly, turn off Call with Hold and Release as well, then hold the side button and a volume button.</p></li>
+<li><h3>Handoff has a new home</h3><p>It is in General, AirPlay &amp; Continuity. The separate iPhone Handoff feature shares one phone number between two iPhones.</p></li>
+<li><h3>Profiles are under VPN &amp; Device Management</h3><p>Find that screen in General. With a DNS profile installed, it is called VPN, DNS &amp; Device Management.</p></li>
+</ul>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap pair">
+<h2>Other guides worth reading</h2>
+<ul class="list">
+<li><h3><a href="https://support.apple.com/guide/personal-safety/welcome/web">Apple Personal Safety guide</a></h3><p>The best source if someone you know may have access to your phone. Kept current for iOS 27.</p></li>
+<li><h3><a href="https://ssd.eff.org/module/how-to-get-to-know-iphone-privacy-and-security-settings">EFF: iPhone privacy and security</a></h3><p>Clear reasons behind each setting. Reviewed September 2025, for iOS 26.</p></li>
+<li><h3><a href="https://www.privacyguides.org/en/os/ios-overview/">Privacy Guides: iOS overview</a></h3><p>Goes further on limiting what Apple itself collects.</p></li>
+<li><h3><a href="https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf">CISA: mobile communications</a></h3><p>Short US government advice for people at high risk. December 2024.</p></li>
+<li><h3><a href="https://www.cisecurity.org/benchmark/apple_ios">CIS Benchmark for iOS</a></h3><p>The standard that companies use for managed iPhones. Free PDF, version for iOS 26.</p></li>
+<li><h3><a href="https://www.ncsc.gov.uk/collection/device-security-guidance/platform-guides/ios-and-ipados">UK NCSC: iOS and iPadOS</a></h3><p>For organizations that set up iPhones for staff.</p></li>
+<li><h3><a href="https://github.com/iAnonymous3000/iOS-Hardening-Guide">iOS Hardening Guide on GitHub</a></h3><p>Broad and popular, but last updated in November 2024, so some menus have moved.</p></li>
+<li><h3><a href="https://github.com/D3vil0p3r/ios-harden-before-coffee">Harden Before Coffee on GitHub</a></h3><p>A short checklist, with steps for keeping data off iCloud.</p></li>
+<li><h3><a href="https://digital-defense.io/">Digital Defense</a></h3><p>A checklist for all your devices and accounts, not just your phone. Also <a href="https://github.com/lissy93/personal-security-checklist">on GitHub</a>.</p></li>
+<li><h3><a href="https://securityplanner.consumerreports.org/">Consumer Reports Security Planner</a></h3><p>Answer a few questions to get a plan for your situation.</p></li>
+<li><h3><a href="https://github.com/mvt-project/mvt">Mobile Verification Toolkit</a></h3><p>A forensic tool that looks for traces of spyware. For trained users, not beginners. My <a href="https://github.com/hevnsnt/mvt-auto">mvt-auto</a> automates the backup and analysis.</p></li>
+</ul>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap pair">
+<h2>About this guide</h2>
+<div class="prose">
+<p>I am a former CenturyLink CISO and an incident commander. <a href="../../about.html">Career background</a>.</p>
+<p>The steps were checked against Apple’s iOS 27 documentation, and against carrier, government and news sources where Apple’s was not enough. Each source is linked under its step. Labels vary a little by model, carrier and region. The screens are simplified drawings, not screenshots.</p>
+<p>The first topic list came from iVerify’s in-app guides. This page is not affiliated with Apple or iVerify. Your checkmarks stay in this browser and are never sent anywhere.</p>
+<p>Found a mistake or a menu that has moved? <a href="../../contact.html">Tell me</a>.</p>
+</div>
+</div></section>
+</div>
+</main>
+<footer><div class="wrap"><div>© 2026 SixCyber LLC, Kansas City, Missouri</div><ul><li><a href="../../kansas-city-cybersecurity.html">Kansas City cybersecurity</a></li><li><a rel="me" href="https://www.linkedin.com/in/billswearingen">LinkedIn</a></li><li><a rel="me" href="https://x.com/hevnsnt">X</a></li><li><a rel="me" href="https://github.com/hevnsnt">GitHub</a></li></ul></div></footer>
+<script src="app.js?v=1" defer></script>
+</body>
+</html>
