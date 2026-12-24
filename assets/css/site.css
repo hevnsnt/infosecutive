@@ -87,3 +87,17 @@ footer ul{display:flex;gap:24px}
 
 footer ul{flex-wrap:wrap}/*footer-wrap*/
 .hero .links{font-size:16px}
+
+.seckc{padding:clamp(52px,7vw,100px) 0}
+.seckc-role{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#ffb454}
+.seckc h2{margin-top:14px;font-size:clamp(38px,6.6vw,86px);line-height:1.02;font-weight:800;font-stretch:118%;letter-spacing:-.03em;color:#fff;max-width:14em}
+.seckc h2 span{color:#ffb454}
+.seckc picture{display:block;margin-top:clamp(28px,4vw,48px)}
+.seckc img{width:100%;border-radius:6px}
+.seckc-body{margin-top:32px;display:grid;gap:30px}
+.seckc-body>p{font-size:clamp(20px,2vw,26px);line-height:1.45;color:#e3eaf0;max-width:34em}
+.seckc dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:1px solid #3a4b5c;padding-top:26px}
+.seckc dt{font-size:clamp(26px,3.6vw,46px);font-weight:700;font-stretch:112%;color:#ffb454;line-height:1.1}
+.seckc dd{margin-top:8px;font-size:16px;color:#a9b9c6}
+.seckc .links{margin-top:0}
+@media(max-width:600px){.seckc dl{grid-template-columns:minmax(0,1fr)}}
