@@ -1,39 +1,4 @@
-# robots.txt for SixCyber (sixcyber.com)
-
 User-agent: *
-Allow: /
-
-# Disallow development/build files
-Disallow: /src/
-Disallow: /.git/
-Disallow: /node_modules/
-
-# Allow all major search engines and AI bots
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: LinkedInBot
 Allow: /
 
 Sitemap: https://sixcyber.com/sitemap.xml
